@@ -22,10 +22,14 @@ public class RemoveDuplicates {
             }
         }
 
-        String result = uniqueNumbers.stream()
+        StringBuilder sb = new StringBuilder();
+        sb.append("Результат: ");
+        sb.append(uniqueNumbers.stream()
                 .map(String::valueOf)
-                .collect(Collectors.joining(", "));
+                .collect(Collectors.joining(", ")));
 
-        System.out.println("Результат: " + result);
+        System.out.println(sb.toString());
+
+        System.out.println("Результат: " + uniqueNumbers);
     }
 }
